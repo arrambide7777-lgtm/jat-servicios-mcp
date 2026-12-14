@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "app.netlify.serviciosjat/jat-servicios-mcp",
+  "description": "Verified home services in La Laguna, Mexico (Torreón, Gómez Palacio, Lerdo, Matamoros). 36 official services, $0 MXN client fee, OAuth 2.1 + 1-tap booking links.",
+  "status": "active",
+  "version": "1.0.0",
+  "websiteUrl": "https://serviciosjat.netlify.app/agentes/",
+  "repository": {
+    "url": "https://github.com/arrambide7777-lgtm/jat-servicios-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jatbackend-jat.up.railway.app/mcp"
+    }
+  ]
+}

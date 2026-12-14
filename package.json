@@ -1,0 +1,33 @@
+{
+  "name": "jat-servicios-mcp",
+  "version": "1.0.0",
+  "description": "Official MCP connector for JAT — Servicios al Instante (verified home services in Torreón, Gómez Palacio, Lerdo & Matamoros, Mexico). $0 MXN client fee.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "jat-servicios-mcp": "./bin/jat-mcp.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arrambide7777-lgtm/jat-servicios-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/arrambide7777-lgtm/jat-servicios-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "home-services",
+    "torreon",
+    "la-laguna",
+    "mexico",
+    "jat",
+    "plomero",
+    "electricista",
+    "ai-agent"
+  ],
+  "homepage": "https://serviciosjat.netlify.app/agentes/",
+  "engines": {
+    "node": ">=18"
+  }
+}

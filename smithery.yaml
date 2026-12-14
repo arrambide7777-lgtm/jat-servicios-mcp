@@ -1,0 +1,18 @@
+# Smithery.ai configuration for JAT — Servicios al Instante
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      jatAgentKey:
+        type: string
+        title: "Llave personal de agente JAT (opcional)"
+        description: "Opcional. Déjalo vacío para consultar catálogo, disponibilidad real y crear enlaces de 1 toque. Si quieres levantar solicitudes directas, pégala desde JAT -> Mi Cuenta -> Conectar mi Asistente IA."
+    required: []
+  commandFunction: |-
+    (config) => ({
+      command: "node",
+      args: ["bin/jat-mcp.js"],
+      env: config && config.jatAgentKey ? { JAT_AGENT_KEY: config.jatAgentKey } : {}
+    })
+  exampleConfig: {}
