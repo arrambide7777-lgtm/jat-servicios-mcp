@@ -12,7 +12,7 @@ Conector oficial [Model Context Protocol (MCP)](https://modelcontextprotocol.io)
 | Plataforma | Enlace / Comando |
 |---|---|
 | **Claude / Dot / ChatGPT (1-clic OAuth 2.1)** | `https://jatbackend-jat.up.railway.app/mcp/connect` |
-| **Universal sin cuenta (MCP Streamable HTTP)** | `https://jatbackend-jat.up.railway.app/mcp` |
+| **Universal sin cuenta (MCP Streamable HTTP)** | `https://jatbackend-jat.up.railway.app/mcp/public` |
 | **Google Gemini (Skill oficial 1 toque)** | `https://gemini.google.com/customize/skills/d/1tYVf16E-EROxAyRBtMvJNkJgfLtEBh0V?usp=sharing` |
 | **OpenAPI 3.1 (ChatGPT Actions / REST)** | `https://jatbackend-jat.up.railway.app/openapi-agents.json` |
 | **OAuth 2.1 Discovery** | `https://jatbackend-jat.up.railway.app/.well-known/oauth-authorization-server` |
@@ -22,7 +22,7 @@ Conector oficial [Model Context Protocol (MCP)](https://modelcontextprotocol.io)
 ### Claude Code / Clientes CLI (HTTP directo)
 
 ```bash
-claude mcp add --transport http jat-servicios https://jatbackend-jat.up.railway.app/mcp
+claude mcp add --transport http jat-servicios https://jatbackend-jat.up.railway.app/mcp/public
 ```
 
 ### Claude Desktop / Cursor / Windsurf (`stdio` ligero)

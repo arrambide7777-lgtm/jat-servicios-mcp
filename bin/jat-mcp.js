@@ -5,13 +5,13 @@
  * to JAT's hosted Streamable HTTP MCP endpoint without any private backend code.
  *
  * Env:
- *   JAT_MCP_URL    (optional, default https://jatbackend-jat.up.railway.app/mcp)
+ *   JAT_MCP_URL    (optional, default https://jatbackend-jat.up.railway.app/mcp/public)
  *   JAT_AGENT_KEY  (optional, Bearer jat_agt_... generated in JAT App -> Mi Cuenta -> Mi Asistente IA)
  */
 import readline from "node:readline";
 import http2 from "node:http2";
 
-const MCP_URL = (process.env.JAT_MCP_URL || "https://jatbackend-jat.up.railway.app/mcp").trim();
+const MCP_URL = (process.env.JAT_MCP_URL || "https://jatbackend-jat.up.railway.app/mcp/public").trim();
 const AGENT_KEY = (process.env.JAT_AGENT_KEY || "").trim();
 const REQUEST_TIMEOUT_MS = 15000;
 
